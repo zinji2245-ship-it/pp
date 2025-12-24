@@ -1,0 +1,51 @@
+PRIVACY POLICY
+
+Last updated: [Insert Date]
+
+This Privacy Policy explains how we collect, use, and protect your information when you use our application (the “App”). By using this App, you agree to the practices described in this policy.
+
+1. ABOUT OUR APP
+Our App allows users to place custom orders for children’s books. Orders are sent directly to us via WhatsApp for processing and communication.
+
+2. INFORMATION WE COLLECT
+We may collect the following information:
+- Order details (book type, theme, age group, preferences)
+- Messages you send via WhatsApp
+- Your WhatsApp phone number (for communication only)
+
+We do NOT collect sensitive personal information such as payment details, precise location data, or government-issued identification.
+
+3. HOW WE USE YOUR INFORMATION
+Your information is used only to:
+- Process and fulfill your book orders
+- Communicate with you through WhatsApp
+- Improve our services and user experience
+
+4. WHATSAPP COMMUNICATION
+Our App uses WhatsApp as the main communication channel. Any data shared through WhatsApp is governed by WhatsApp’s own Privacy Policy. We are not responsible for WhatsApp’s data practices.
+
+5. CHILDREN’S PRIVACY
+This App is intended for parents, guardians, and teachers. We do not knowingly collect personal information directly from children under the age of 13. All order details related to children are provided by adults.
+
+6. DATA SHARING
+We do not sell, rent, or share your personal data with third parties. Your information is used strictly to deliver the requested service.
+
+7. DATA SECURITY
+We take reasonable measures to protect your information. However, no digital transmission or storage system is completely secure.
+
+8. DATA RETENTION
+We keep your information only as long as necessary to complete your order and provide support, unless a longer retention period is required by law.
+
+9. YOUR RIGHTS
+You have the right to:
+- Request access to your data
+- Request correction or deletion of your data
+- Stop using the App at any time
+
+10. CHANGES TO THIS POLICY
+We may update this Privacy Policy from time to time. Changes will be posted within the App. Continued use of the App means you accept the updated policy.
+
+11. CONTACT US
+If you have any questions about this Privacy Policy, please contact us via WhatsApp or through the contact information provided in the App.
+
+Thank you for trusting us to create fun and educational books for kids!
